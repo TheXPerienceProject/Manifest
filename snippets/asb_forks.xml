@@ -27,4 +27,13 @@
   <project path="system/gsid" name="android_system_gsid" remote="xpe" />
   <remove-project name="platform/packages/apps/Contacts" />
   <project path="packages/apps/Contacts" name="android_packages_apps_Contacts" remote="xpe" />
+  <!--ASB 2026-12-->
+  <remove-project name="platform/packages/modules/CellBroadcastService" />
+  <project path="packages/modules/CellBroadcastService" name="android_packages_modules_CellBroadcastService" remote="xpe" />
+  <remove-project name="platform/packages/modules/CrashRecovery" />
+  <project path="packages/modules/CrashRecovery" name="android_packages_modules_CrashRecovery" remote="xpe" />
+  <remove-project name="platform/packages/modules/Media" />
+  <project path="packages/modules/Media" name="android_packages_modules_Media" remote="xpe" />
+  <remove-project name="platform/system/apex" />
+  <project path="system/apex" name="android_system_apex" remote="xpe" />
 </manifest>
